@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkySync - Flight Reservation</title>
+
+  <link rel="stylesheet" href="Desgn1.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+
+    <!-- LOGO -->
+    <img src="logo.jpg" alt="SkySync Logo" class="logo">
+
+    <h1>SkySync</h1>
+
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#flights">Flights</a></li>
+      <li><a href="#bookings">Bookings</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+
+    <div class="booking-box">
+      <h2>Book Your Flight</h2>
+
+      <form>
+        <div class="form-grid">
+
+          <div class="input-group">
+            <label>From</label>
+            <input type="text" placeholder="Enter departure city">
+          </div>
+
+          <div class="input-group">
+            <label>To</label>
+            <input type="text" placeholder="Enter destination">
+          </div>
+
+          <div class="input-group">
+            <label>Departure Date</label>
+            <input type="date">
+          </div>
+
+          <div class="input-group">
+            <label>Return Date</label>
+            <input type="date">
+          </div>
+
+          <div class="input-group">
+            <label>Passengers</label>
+            <select>
+              <option>1 Passenger</option>
+              <option>2 Passengers</option>
+              <option>3 Passengers</option>
+              <option>4+ Passengers</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label>Class</label>
+            <select>
+              <option>Economy</option>
+              <option>Business</option>
+              <option>First Class</option>
+            </select>
+          </div>
+
+        </div>
+
+        <button class="search-btn">Search Flights</button>
+      </form>
+    </div>
+
+  </section>
+
+  <!-- FLIGHTS SECTION -->
+  <section class="flights-section" id="flights">
+    <h2>Available Flights</h2>
+
+    <div class="flight-container">
+      
+      <div class="flight-card">
+        <h3>Kalibo to Manila</h3>
+        <p>Direct flight • 1h 30m</p>
+        <span>₱1,500</span>
+        <button>Book Now</button>
+      </div>
+
+      <div class="flight-card">
+        <h3>Manila to Tokyo</h3>
+        <p>Direct flight • 4h 30m</p>
+        <span>₱12,500</span>
+        <button>Book Now</button>
+      </div>
+
+      <div class="flight-card">
+        <h3>Cebu to Singapore</h3>
+        <p>Direct flight • 3h 45m</p>
+        <span>₱8,900</span>
+        <button>Book Now</button>
+      </div>
+
+      <div class="flight-card">
+        <h3>Iloilo to Seoul</h3>
+        <p>1 Stop • 6h 20m</p>
+        <span>₱14,700</span>
+        <button>Book Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOOKINGS SECTION -->
+  <section class="bookings-section" id="bookings">
+    <h2>Your Bookings</h2>
+
+    <div class="booking-list">
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+
+    <div class="card">
+      <h3>Fast Booking</h3>
+      <p>Reserve tickets quickly with a smooth booking system.</p>
+    </div>
+
+    <div class="card">
+      <h3>Affordable Flights</h3>
+      <p>Find affordable flights and travel deals easily.</p>
+    </div>
+
+    <div class="card">
+      <h3>24/7 Support</h3>
+      <p>Customer support anytime for your travel concerns.</p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 SkySync | Flight Reservation Website</p>
+  </footer>
+
+  <script src="Entry.js"></script>
+
+</body>
+</html>
